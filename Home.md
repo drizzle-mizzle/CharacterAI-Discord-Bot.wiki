@@ -1,5 +1,5 @@
 # CharacterAI Discord Bot
-Unofficial Discord integration with [CharacterAI](https://beta.character.ai/) service which you can use to add any character on your Discord server.
+An unofficial Discord integration with [CharacterAI](https://beta.character.ai/) service which you can use to add any character on your Discord server.
 
 ![Logo](https://i.imgur.com/H5hDipp.jpg)
 
