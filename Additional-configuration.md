@@ -1,4 +1,3 @@
-## Additional configuration
 - If you want to give other users ability to configure a bot, give them a role and place it's name in `discord_bot_role`.
 - Specify prefixes in `discord_bot_prefixes`.
 - Set `default_audience_mode` to `true` if you want it to be enabled by default on a bot launch.
