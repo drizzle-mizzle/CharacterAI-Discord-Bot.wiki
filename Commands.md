@@ -42,6 +42,6 @@
   - Type: `0` - Playing, `1` - Streaming, `2` - Listening, `3` - Watching, `4` - Custom, `5` - Competing *(idk if everything works)*
   - *(default `type` value = 0)*
   - *(provide `0` for `text` to clear activity)*
-- `status <type> - change bot presence status
+- `status <type>` - change bot presence status
   - Type: `0` - Offline, `1` - Online, `2` - Idle, `3` - AFK, `4` - DND, `5` - Invisible *(idk if everything works)*
 - `ping` - check latency
