@@ -6,4 +6,5 @@
 - Set `description_in_playing_status` to `false` if you want to disable short character desctiptions in playing status.
 - Specify `rate_limit` with amount of maximum allowed messages per minute for each user.
 - Specify `buttons_remove_delay` with a time (in seconds) when swipe buttons should be automatically removed *(you can set it to 0 to disable it completely, but it can cause a problem when buttons on some old messages, which can't be swiped anymore, do not disappear at all)*
-- Set `auto_setup` to `true` and specify `auto_char_id` with id of a character if you want the bot to set character automatically after every relaunch. 
+- Set `auto_setup` to `true` and specify `auto_char_id` with id of a character if you want the bot to set character automatically after every relaunch.
+> 🩼⚡You will probably need to force `reset` in the channel where you'll want to call a character, as `auto_setup` executes without channel context. In this regard new `history id` can't be linked with any channel and bot will not send message to the character.
