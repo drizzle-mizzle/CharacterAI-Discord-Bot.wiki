@@ -1,4 +1,3 @@
-##  How to set up
 1. Download [Last Release](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/releases/latest)
 2. Create a new Discord application with a bot (you can easily find guide on the internet, so I won't focus on this part here).
     - *(don't forget to give it all `Text permissions`, allow it to change nickname and enable all `Privileged Gateway Intents` switchers)*
