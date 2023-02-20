@@ -48,6 +48,8 @@
 
 ## Audience mode (experimental)
 
+> These are very old screenshots and some things may look different now
+
 ![image](https://user-images.githubusercontent.com/55811932/208913065-e367dbfa-8296-43dd-a0fc-c5aec847f9e2.png)
 
 When you talk with a character you can use only one character.ai account for every user on your server, and it does puts some limitations on a conversation. Thinking about it, I decided to try to "explain" character that there are many different users who speak with him using a single account. And... it really worked lol.
