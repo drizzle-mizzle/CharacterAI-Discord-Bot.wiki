@@ -45,3 +45,24 @@
 - `status <type>` - change bot presence status
   - Type: `0` - Offline, `1` - Online, `2` - Idle, `3` - AFK, `4` - DND, `5` - Invisible *(idk if everything works)*
 - `ping` - check latency
+
+## Audience mode (experimental)
+
+![image](https://user-images.githubusercontent.com/55811932/208913065-e367dbfa-8296-43dd-a0fc-c5aec847f9e2.png)
+
+When you talk with a character you can use only one character.ai account for every user on your server, and it does puts some limitations on a conversation. Thinking about it, I decided to try to "explain" character that there are many different users who speak with him using a single account. And... it really worked lol.
+If you add a nickname and a quote to your reply, the character will, usually, understand the context, and his answers will be more consistent.
+> This feature is disabled by default, but you can enable it with `amode` command.
+> Be careful, as it can break some characters or make their answers look strange.
+
+**How does it looks in Discord:**
+
+![image](https://user-images.githubusercontent.com/55811932/208031628-a52057dc-9cf4-4344-b1f0-3abd1c9ba51f.png)
+
+![image](https://user-images.githubusercontent.com/55811932/208033040-f5385d42-c410-4471-9e07-58ef6310462a.png)
+
+**How it actually is:**
+
+![image](https://user-images.githubusercontent.com/55811932/208031792-d971acc6-afca-4bf4-8888-f287679c4f8b.png)
+
+![image](https://user-images.githubusercontent.com/55811932/208032085-301df36b-e335-49af-9974-65b617c73f74.png)
