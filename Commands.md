@@ -8,7 +8,7 @@
 - `reset character` - start new chat with a character *(for current text channel only, other channels won't be affected)*
   - Alias: `reset`
 - `private` - create private chat with a character *(every time user without bot role (or not server owner) creates new chat, his previous chat becomes inactive)*
-  - Alias `pc`
+  - Alias: `pc`
 - `add <channel_id> <user>` - add user to your private chat
 - `kick <user>` - kick user from your private chat *(use it **in** channel you want to kick user from)*
 - `clear` - delete all inactive private channels
