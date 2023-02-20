@@ -1,0 +1,47 @@
+## Commands
+- `help`
+- `link` - Get original character link
+- `find character <query>` - find and set character by it's name
+  - Alias: `find`
+- `set character <id>` - set character by id
+  - Aliases: `set`, `sc`
+- `reset character` - start new chat with a character *(for current text channel only, other channels won't be affected)*
+  - Alias: `reset`
+- `private` - create private chat with a character *(every time user without bot role (or not server owner) creates new chat, his previous chat becomes inactive)*
+  - Alias `pc`
+- `add <channel_id> <user>` - add user to your private chat
+- `kick <user>` - kick user from your private chat *(use it **in** channel you want to kick user from)*
+- `clear` - delete all inactive private channels
+- `audience toggle <mode>` - enable/disable audience mode *(What is the audience mode - read below)*
+  - Alias: `amode`
+  - Mode: `0` - disabled, `1` - username only, `2` - quote only, `3` - quote and username
+- `call user <user> <any text>` - Make character call other user *(you can use it to make two bots talk to each other)*
+  - Aliases: `call`, `cu`
+  - Example: `@some_character call @another_character Do you love donuts?`
+  - *(if no text argument provided, default `"Hey!"` will be used)*
+- `skip <amount>` - Make character ignore next few messages *(use it to stop bots' conversation)*
+  - Alias: `delay`
+  - *(if no amount argument provided, default `3` will be used)*
+  - *(commands will not be ignored, amount can be reduced with another call)*
+- `reply chance <chance>` - Change the probability of random replies on new users' messages `in %` *(It's better to use it with audience mode enabled)*
+  - Alias: `rc`
+  - Example: `rc 50` => `Probability of random answers was changed from 0% to 50%`
+  - *(default value = 0%)*
+  - *(keep in mind that with this feature enabled, commands can be executed without bot prefix/mention)*
+- `hunt <@user_mention>` - Make character always reply on messages of a certain user
+- `unhunt <@user_mention>` - Stop hunting user
+- `hunt chance <@user_mention> <chance>` - Change the probability of replies to a hunted user `in %`
+  - Alias: `hc`
+  - Example: `hc @user 50` => `Probability of replies for @user was changed from 100% to 50%`
+  - *(default value = 100%)*
+- `ignore <@user_mention>` - Prevent user from calling the bot
+  - Alias: `ban`
+- `allow <@user_mention>` - Allow user to call the bot
+  - Alias: `unban`
+- `activity <text> <type>` - change bot activity status
+  - Type: `0` - Playing, `1` - Streaming, `2` - Listening, `3` - Watching, `4` - Custom, `5` - Competing *(idk if everything works)*
+  - *(default `type` value = 0)*
+  - *(provide `0` for `text` to clear activity)*
+- `status <type> - change bot presence status
+  - Type: `0` - Offline, `1` - Online, `2` - Idle, `3` - AFK, `4` - DND, `5` - Invisible *(idk if everything works)*
+- `ping` - check latency
