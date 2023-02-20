@@ -1,4 +1,3 @@
-## Commands
 - `help`
 - `link` - Get original character link
 - `find character <query>` - find and set character by it's name
