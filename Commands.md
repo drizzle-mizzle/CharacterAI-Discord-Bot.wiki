@@ -14,6 +14,7 @@
 - `audience toggle <mode>` - enable/disable audience mode *(What is the audience mode - read below)*
   - Alias: `amode`
   - Mode: `0` - disabled, `1` - username only, `2` - quote only, `3` - quote and username
+  - Example: `amode 3` => ` Audience mode: quote and username!`
 - `call user <user> <any text>` - Make character call other user *(you can use it to make two bots talk to each other)*
   - Aliases: `call`, `cu`
   - Example: `@some_character call @another_character Do you love donuts?`
