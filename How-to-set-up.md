@@ -20,7 +20,15 @@
 10. Launch the bot:
   - **Windows:**
     - Simply run **CharacterAI_Discord_Bot.exe**
-  - **Linux**
+  - **Linux:**
+    - Execute `sudo apt update && sudo apt upgrade && sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2` (never tested it on non-Debian-like distros)
+    - Execute `chmod 777 ./CharacterAI_Discord_Bot`
+    - Run `./CharacterAI_Discord_Bot`
+  - **WSL (Windows Subsystem for Linux):**
+    - See [How to Install Ubuntu on WSL2 on Windows](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-10#1-overview)
+    - In Windows, unzip bot archive in any convenient directory. I'll use C:\ root directory for axample.
+    - Go to Ubuntu. Execute `sudo apt update && sudo apt upgrade && sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2`.
+    - Move to the bot directory: cd /mnt/c/cAI-Discord-Linux-x64 - /mnt/c/ stands for C volume as a mounted drive.
     - Execute `chmod 777 ./CharacterAI_Discord_Bot`
     - Run `./CharacterAI_Discord_Bot`
 11. Set character:
