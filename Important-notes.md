@@ -4,4 +4,4 @@ If you want a separate history for some of your public channels, you can simply 
 
 ## upd 31.03.2023:
 At least 500mb of storage is required, due to the need to use a Puppeteer now.<br>
-RAM consuming still seems to stay under 50mb.
+RAM consuming still seems to stay under 50-60mb.
