@@ -49,3 +49,4 @@
     ![chrome_2fdXOMDEcS](https://user-images.githubusercontent.com/55811932/211129208-8cb7cc80-d1cd-4c04-a0f1-e146345972cc.gif)
 
 **12. Enjoy converstaion!**
+0. Please, read [Important Notes](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Important-notes) to avoid some silly questions.
