@@ -22,7 +22,7 @@
   - **Windows:**
     - Simply run **CharacterAI_Discord_Bot.exe**
   - **Linux:**
-    - Execute `sudo apt update && sudo apt upgrade && sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2` (never tested it on non-Debian-like distros)
+    - Install [dependencies](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md#chrome-headless-doesnt-launch-on-unix) (for Debian-like distros: `sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2`)
     - Execute `chmod 777 ./CharacterAI_Discord_Bot`
     - Run `./CharacterAI_Discord_Bot`
   - **WSL (Windows Subsystem for Linux):**
