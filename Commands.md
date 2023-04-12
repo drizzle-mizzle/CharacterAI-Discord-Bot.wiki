@@ -11,10 +11,11 @@
 - `add <channel_id> <user>` - add user to your private chat
 - `kick <user>` - kick user from your private chat *(use it **in** channel you want to kick user from)*
 - `clear` - delete all inactive private channels
-- `audience toggle <mode>` - enable/disable audience mode *(What is the audience mode - read below)*
+- `audience mode <mode>` - enable/disable audience mode *(What is the audience mode - read below)*
   - Alias: `amode`
   - Mode: `0` - disabled, `1` - username only, `2` - quote only, `3` - quote and username
   - Example: `amode 3` => ` Audience mode: quote and username!`
+  - Example: `amode` => ` Current mode: disabled`
 - `call user <user> <any text>` - Make character call other user *(you can use it to make two bots talk to each other)*
   - Aliases: `call`, `cu`
   - Example: `@some_character call @another_character Do you love donuts?`
