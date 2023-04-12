@@ -1,20 +1,20 @@
-- `help <page>` - commands
+- `help <page>` - Commands
 - `link` - Get original character link
-- `find character <query>` - find and set character by it's name
+- `find character <query>` - Find and set character by it's name
   - Alias: `find`
-- `set character <id>` - set character by id
+- `set character <id>` - Set character by id
   - Aliases: `set`, `sc`
-- `reset character` - start new chat with a character *(for current text channel only, other channels won't be affected)*
+- `reset character` - Start new chat with a character *(for current text channel only, other channels won't be affected)*
   - Alias: `reset`
-- `history <id?>` - get or set history id for a current channel
+- `history <id?>` - Get or set history id for a current channel
   - Example: `history` => `Current history_id: 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g`
   - Example: `history new_id` => `History_id for this channel was changed from 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g to new_id`
 - `private` - create private chat with a character *(every time user without bot role (or not server owner) creates new chat, his previous chat becomes inactive)*
   - Alias: `pc`
-- `add <channel_id> <user>` - add user to your private chat
-- `kick <user>` - kick user from your private chat *(use it **in** channel you want to kick user from)*
-- `clear` - delete all inactive private channels
-- `audience mode <mode?>` - enable/disable audience mode *(What is the audience mode - read below)*
+- `add <channel_id> <user>` - Add user to your private chat
+- `kick <user>` - Kick user from your private chat *(use it **in** channel you want to kick user from)*
+- `clear` - Delete all inactive private channels
+- `audience mode <mode?>` - Enable/disable audience mode *(What is the audience mode - read below)*
   - Alias: `amode`
   - Mode: `0` - disabled, `1` - username only, `2` - quote only, `3` - quote and username
   - Example: `amode 3` => `Audience mode: quote and username!`
@@ -26,7 +26,7 @@
 - `skip <amount>` - Make character ignore next few messages *(use it to stop bots' conversation)*
   - *(if no amount argument provided, default `1` will be used)*
   - *(commands will not be ignored, amount can be reduced with another call)*
-- `delay <time in seconds>` - add delay to character responeses (may be useful if you don't want two bots to reply to each other too fast)
+- `delay <time in seconds>` - Add delay to character responeses (may be useful if you don't want two bots to reply to each other too fast)
   - Example: `delay 5` => `Replies delay for current channel was changed from 0s to 5s`
 - `reply chance <chance>` - Change the probability of random replies on new users' messages `in %` *(It's better to use it with audience mode enabled)*
   - Alias: `rc`
@@ -43,11 +43,11 @@
   - Alias: `ban`
 - `allow <@user_mention>` - Allow user to call the bot
   - Alias: `unban`
-- `activity <text> <type>` - change bot activity status
+- `activity <text> <type>` - Change bot activity status
   - Type: `0` - Playing, `1` - Streaming, `2` - Listening, `3` - Watching, `4` - Custom, `5` - Competing *(idk if everything works)*
   - *(default `type` value = 0)*
   - *(provide `0` for `text` to clear activity)*
-- `status <type>` - change bot presence status
+- `status <type>` - Change bot presence status
   - Type: `0` - Offline, `1` - Online, `2` - Idle, `3` - AFK, `4` - DND, `5` - Invisible *(idk if everything works)*
 - `ping` - check latency
 
