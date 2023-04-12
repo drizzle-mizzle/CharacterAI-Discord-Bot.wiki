@@ -20,7 +20,7 @@
   - Example: `@some_character call @another_character Do you love donuts?`
   - *(if no text argument provided, default `"Hey!"` will be used)*
 - `skip <amount>` - Make character ignore next few messages *(use it to stop bots' conversation)*
-  - *(if no amount argument provided, default `3` will be used)*
+  - *(if no amount argument provided, default `1` will be used)*
   - *(commands will not be ignored, amount can be reduced with another call)*
 - `reply chance <chance>` - Change the probability of random replies on new users' messages `in %` *(It's better to use it with audience mode enabled)*
   - Alias: `rc`
