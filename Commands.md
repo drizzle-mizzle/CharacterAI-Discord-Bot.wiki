@@ -6,7 +6,8 @@
   - Aliases: `set`, `sc`
 - `reset character` - Start new chat with a character *(for current text channel only, other channels won't be affected)*
   - Alias: `reset`
-- `history <id?>` - Get or set history id for a current channel
+- `set history <id?>` - Get or set history id for a current channel
+  - Aliases: `history`, `sh`
   - Example: `history` => `Current history_id: 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g`
   - Example: `history new_id` => `History_id for this channel was changed from 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g to new_id`
 - `private` - create private chat with a character *(every time user without bot role (or not server owner) creates new chat, his previous chat becomes inactive)*
