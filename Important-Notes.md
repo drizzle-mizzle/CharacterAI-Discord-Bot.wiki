@@ -7,6 +7,6 @@ If you want to create a separate chat history for some channel, simply use `rese
 ![image](https://user-images.githubusercontent.com/55811932/230456530-c08aa6fc-6d25-4322-8911-1d521c782a79.png)<br>
 Due to the condition that the main functional part of this bot is the sending of a various text messages to a character, sometimes you may suddenly encounter the problem that your message starts with a word that is being reserved for a certain command. How to deal with it? - just add a spacebar before this word so it wouldn't be recognized as a command.
 
-## [upd 31.03.2023] Memory consuming:
+## [upd 14.04.2023] Memory consuming:
 At least 500mb of storage is required, due to the need to use a Puppeteer now.<br>
-RAM consuming still seems to stay under 50-60mb.
+RAM consuming is between 100-200mb
