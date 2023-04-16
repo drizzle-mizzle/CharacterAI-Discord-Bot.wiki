@@ -1,7 +1,9 @@
 - If you want to give other users ability to configure a bot, give them a role and place it's name in `discord_bot_role`.
 - Specify prefixes in `discord_bot_prefixes`.
 - Specify name for the category with private channels in `discord_private_category_name`.
-- Set `default_audience_mode` to `true` if you want it to be enabled by default on a bot launch.
+- Specify `default_audience_mode` with `1`/`2`/`3` if you want it to be enabled by default on the bot launch.
+- `audience_mode_quote_format` - Custom quote format for the audience mode.
+- `audience_mode_username_format` - Custom username format for the audience mode.
 - Specify `default_no_permission_file` with a name of the gif/image you want to be shown when non-privileged user tries to execute bot commands *(or just leave it empty to disable it)*
 - Set `private_chat_role_required` to `true` if you don't want to allow users wihout bot role to create private channels.
 - Set `use_character_avatar` to `false` if you want to prevent bot from using character's avatar.
@@ -14,4 +16,7 @@
 - Set `enable_stop_button` to `false` if you want to disable stop buttons.
 - Specify `buttons_remove_delay` with a time (in seconds) when swipe buttons should be automatically removed *(you can set it to 0 to disable it completely, but it can cause a problem when buttons on some old messages (which can't be swiped anymore) do not disappear at all)*
 - Set `auto_setup` to `true` and specify `auto_char_id` with id of a character if you want the bot to set character automatically after every relaunch.
-- Specify `custom_chrome_directory` with a path you want bot to download chrome into. Can be used for several bots at once for space saving.
+- Specify `custom_chrome_directory` with a path you want bot to be download chrome into. Can be used for several bots at once for space saving. 
+  - Ex. Linux: `~/some_folder/chrome_browser_folder`; Ex. Windows (double slash required): `C:\\some_folder\\chrome_browser_folder`
+- Specify `custom_chrome_executable_full_path` with a full path to predownloaded chrome/chromium executable file.
+  - Ex. Linux: `~/some_folder/chrome_browser_folder/chrome`; Ex. Windows (double slash required): `C:\\some_folder\\chrome_browser_folder\\chrome.exe`
