@@ -18,5 +18,6 @@
 - Set `auto_setup` to `true` and specify `auto_char_id` with id of a character if you want the bot to set character automatically after every relaunch.
 - Specify `custom_chrome_directory` with a path you want bot to be download chrome into. Can be used for several bots at once for space saving. 
   - Ex. Linux: `~/some_folder/chrome_browser_folder`; Ex. Windows (double slash required): `C:\\some_folder\\chrome_browser_folder`
-- Specify `custom_chrome_executable_full_path` with a full path to predownloaded chrome/chromium executable file.
-  - Ex. Linux: `~/some_folder/chrome_browser_folder/chrome`; Ex. Windows (double slash required): `C:\\some_folder\\chrome_browser_folder\\chrome.exe`
+- Specify `custom_chrome_executable_full_path` with a full path to predownloaded chrome/chromium executable file (it will overwrite `custom_chrome_directory` setting)
+  - Ex. Linux: `~/some_folder/chrome_browser_folder/chrome`;
+  - Ex. Windows (double slash required): `C:\\some_folder\\chrome_browser_folder\\chrome.exe`
