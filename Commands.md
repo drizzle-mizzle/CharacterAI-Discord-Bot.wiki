@@ -1,4 +1,4 @@
-###### ⚡ Text arguments with multiple words must be quoted: `some_command "word1, word2"`
+###### ⚡ Some text arguments with multiple words may require to be quoted: `some_command "word1, word2"`
 ###### ⚡ In <argument?> - "?" stands for an optional argument.
 
 - `help <page?>` - Commands
@@ -9,10 +9,15 @@
   - Aliases: `set`, `sc`
 - `reset character` - Start new chat with a character *(for current text channel only, other channels won't be affected)*
   - Alias: `reset`
-- `set history <id?>` - Get or set history id for a current channel
-  - Aliases: `history`, `sh`
-  - Example: `history` => `Current history_id: 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g`
-  - Example: `history new_id` => `History_id for this channel was changed from 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g to new_id`
+- `get history` - Get history id for a current channel
+  - Example: `gh` => `Current history_id: 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g`
+  - Alias: `gh`
+- `set history <id>` - Set history id for a current channel
+  - Alias: `sh`
+  - Example: `sh new_id` => `History_id for this channel was changed from 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g to new_id`
+- `continue history <channel> - Copy history id from another channel
+  - Alias: `ch`
+  - Example: `ch #channel2` => `History_id for this channel was changed from channel1_history_id to channel2_history_id`
 - `private` - create private chat with a character *(every time user without bot role (or not server owner) creates new chat, his previous chat becomes inactive)*
   - Alias: `pc`
 - `add <channel_id> <user>` - Add user to your private chat
@@ -54,6 +59,7 @@
 - `status <type>` - Change bot presence status
   - Type: `0` - Offline, `1` - Online, `2` - Idle, `3` - AFK, `4` - DND, `5` - Invisible *(idk if everything works)*
 - `ping` - check latency
+- `reboot` - Relaunch browser. Use it if character begings to respond way too slow
 
 ## Audience mode (experimental)
 
