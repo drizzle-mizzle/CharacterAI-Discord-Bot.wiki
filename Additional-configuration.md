@@ -1,5 +1,5 @@
 - If you want to give other users ability to configure a bot, give them a role and place its name in `discord_bot_role`.
-  - *(or simply re-invite bot to the server, if it has manage roles permission, it will create it by itself)
+  - *(or simply re-invite bot to the server, if it has manage roles permission, it will create it by itself)*
 - Specify prefixes in `discord_bot_prefixes`.
 - Specify name for the category with private channels in `discord_private_category_name`.
 - Specify `default_audience_mode` with `1`/`2`/`3` if you want it to be enabled by default on the bot launch.
