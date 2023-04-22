@@ -60,7 +60,7 @@
   - Type: `0` - Offline, `1` - Online, `2` - Idle, `3` - AFK, `4` - DND, `5` - Invisible *(idk if everything works)*
 - `ping` - check latency
 - `reboot` - Relaunch browser. Use it if character begings to respond way too slow
-- `servers-list` - Show joined servers *(can be executed only by hoster, see (Public mode)[https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode])*
+- `servers-list` - Show joined servers *(can be executed only by hoster, see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode))*
 
 ## Audience mode (experimental)
 
