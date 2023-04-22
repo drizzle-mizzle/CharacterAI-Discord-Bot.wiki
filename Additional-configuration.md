@@ -22,4 +22,4 @@
 - Specify `custom_chrome_executable_full_path` with a full path to predownloaded chrome/chromium executable file (it will overwrite `custom_chrome_directory` setting). Use it if you want bot to use one of your pre-installed browsers, or if you have issues with embedded one.
   - ex. Linux: `~/some_folder/chrome_browser_folder/chrome`;
   - ex. Windows (double slash required): `C:\\some_folder\\chrome_browser_folder\\chrome.exe`
-`public_mode` and `hoster_discord_id` - see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode)
+- `public_mode` and `hoster_discord_id` - see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode)
