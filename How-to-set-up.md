@@ -3,7 +3,8 @@
     - **All** `Privileged Gateway Intents` are required
     - Required permissions:
     
-      ![image](https://user-images.githubusercontent.com/55811932/233805332-f08ebd05-dd23-4524-ac2a-7bc683b3f613.png)
+      ![image](https://user-images.githubusercontent.com/55811932/233805332-f08ebd05-dd23-4524-ac2a-7bc683b3f613.png)<br>
+    - `Manage Channels` permission is required only for `private` command. You can don't give it to the bot if you feel unsafe with it, but `private` won't work.
 
 3. Get your bot token and place it in `Config.json` file.
 4. Create [CharacterAI](https://beta.character.ai/) account if you don't have one.
