@@ -1,7 +1,10 @@
 1. Download [Last Release](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/releases/latest)
 2. Create a new Discord application with a bot (you can easily find guide on the internet, so I won't focus on this part here).
-    - *(all `Privileged Gateway Intents` are required)*
-    - *(also, if you want a `private` command to work, `Administrator permissions` are required too; if you dont, just give your bot all other perms so it was able to write stuff in channels, send links and messages, edit messages, add reactions and change its nickname)*
+  - **All** `Privileged Gateway Intents` are required
+  - Required permissions:
+    
+    ![image](https://user-images.githubusercontent.com/55811932/233805332-f08ebd05-dd23-4524-ac2a-7bc683b3f613.png)
+
 3. Get your bot token and place it in `Config.json` file.
 4. Create [CharacterAI](https://beta.character.ai/) account if you don't have one.
 5. Sign in, open DevTools (<Ctrl+Shift+J> in Chrome), find "Network" page and go to the "Fetch/XHR" section.
