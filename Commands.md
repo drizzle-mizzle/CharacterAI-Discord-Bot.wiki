@@ -18,7 +18,7 @@
 - `continue history <channel>` - Copy history id from another channel
   - Alias: `continue`, `ch`
   - Example: `continue #channel2` => `History_id for this channel was changed from channel1_history_id to channel2_history_id`
-- `private` - Create private chat with a character *(every time user without bot role (or not server owner) creates new chat, his previous chat becomes inactive)*
+- `private` - Create a private chat with a character *(every time the user without a bot role (or not a server owner) creates new chat, his previous chat becomes inactive)*
   - Alias: `pc`
 - `add <channel_id> <user>` - Add user to your private chat
 - `kick <user>` - Kick user from your private chat *(use it **in** channel you want to kick user from)*
