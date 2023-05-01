@@ -7,7 +7,7 @@
   - Alias: `find`
 - `set character <id>` - Set character by id
   - Aliases: `set`, `sc`
-- `reset character` - Start new chat with a character *(for current text channel only, other channels won't be affected)*
+- `reset character` - Start new chat with a character *(for a current channel only, other channels won't be affected)*
   - Alias: `reset`
 - `get history` - Get history id for a current channel
   - Example: `gh` => `Current history_id: 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g`
@@ -23,7 +23,7 @@
 - `add <channel_id> <user>` - Add user to your private chat
 - `kick <user>` - Kick user from your private chat *(use it **in** channel you want to kick user from)*
 - `clear` - Delete all inactive private channels
-- `audience mode <mode?>` - Enable/disable audience mode *(What is the audience mode - read below)*
+- `audience mode <mode?>` - Enable/disable audience mode *(what is the audience mode - read below)*
   - Alias: `amode`
   - Mode: `0` - disabled, `1` - username only, `2` - quote only, `3` - quote and username
   - Example: `amode 3` => `Audience mode: quote and username!`
@@ -59,8 +59,11 @@
 - `status <type>` - Change bot presence status
   - Type: `0` - Offline, `1` - Online, `2` - Idle, `3` - AFK, `4` - DND, `5` - Invisible *(idk if everything works)*
 - `ping` - check latency
-- `reboot` - Relaunch browser. Use it if character begings to respond way too slow
+- `target language <language code>` - Change the target language for translate button. You can find all supported languages here: [DeepL API Docs](https://www.deepl.com/ru/docs-api/translate-text/translate-text/)
+  - Alias: `lang`
+- `reboot` - Relaunch browser. Use it if character begings to respond way too slow.
 - `servers-list` - Show joined servers *(can be executed only by hoster, see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode))*
+- `all-alert <text>` - Send a broadcast message to all known channels.
 
 ## Audience mode (experimental)
 
