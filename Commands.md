@@ -9,6 +9,7 @@
   - Aliases: `set`, `sc`
 - `reset character` - Start new chat with a character *(for a current channel only, other channels won't be affected)*
   - Alias: `reset`
+  - Use `reset -all` to drop a history in all channels **on the server**
 - `get history` - Get history id for a current channel
   - Example: `gh` => `Current history_id: 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g`
   - Alias: `gh`
