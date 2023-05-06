@@ -26,3 +26,4 @@
 - `public_mode` and `hoster_discord_id` - see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode).
 - Set `enable_translate_button` to `true` and specify `deepl_api_token` with your DeepL API token if you want to use embedded messages translator. To get a token, you will need to [create a DeepL account and subscribe on a (free) DeepL API plan.](https://www.deepl.com/pro-api?cta=header-pro-api)
 - Specify `default_translate_language` with a language you want `translate button` to translate messages on by default. You can see all supported languages here: [DeepL API Docs](https://www.deepl.com/ru/docs-api/translate-text/translate-text/).
+- Specify `discord_error_log_channel_id` with ID of a channel you want bot to send error messages to (experimental, not all errors can be captured).
