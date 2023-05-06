@@ -38,14 +38,14 @@
   - *(commands will not be ignored, amount can be reduced with another call)*
 - `delay <time in seconds>` - Add delay to character responeses (may be useful if you don't want two bots to reply to each other too fast)
   - Example: `delay 5` => `Replies delay for current channel was changed from 0s to 5s`
-- `reply chance <chance>` - Change the probability of random replies on new users' messages `in %`. It's better to use it with `audience mode` enabled. Also, if you use it on a big sever with fast chat speed, consider using fractional values, like `0.2` (0.2/100 = 1 message out of 500), as a bigger chance may appear too big for you.
+- `reply chance <chance>` - Change the probability of random replies on new users' messages `in %`(works per channel). It's better to use it with the `audience mode` enabled. If you use it on a big server with a fast chat speed, consider using the fractional values, like `0.2` (0.2/100 = 1 message out of 500).
   - Alias: `rc`
-  - Example: `rc 50` => `Probability of random answers was changed from 0% to 50%`
+  - Example: `rc 50` => `Probability of random replies in current channel was changed from 0% to 50%`
   - *(default value = 0%)*
   - *(keep in mind that with this feature enabled, commands can be executed without bot prefix/mention)*
-- `hunt <@user_mention>` - Make character always reply on messages of a certain user
+- `hunt <@user_mention>` - Make character always reply on messages of a certain user (works per channel)
 - `unhunt <@user_mention>` - Stop hunting user
-- `hunt chance <@user_mention> <chance>` - Change the probability of replies to a hunted user `in %`
+- `hunt chance <@user_mention> <chance>` - Change the probability of replies to a hunted user `in %` (works per channel)
   - Alias: `hc`
   - Example: `hc @user 50` => `Probability of replies for @user was changed from 100% to 50%`
   - *(default value = 100%)*
