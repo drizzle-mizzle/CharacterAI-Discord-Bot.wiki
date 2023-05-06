@@ -42,7 +42,6 @@
   - Alias: `rc`
   - Example: `rc 50` => `Probability of random replies in current channel was changed from 0% to 50%`
   - *(default value = 0%)*
-  - *(keep in mind that with this feature enabled, commands can be executed without bot prefix/mention)*
 - `hunt <@user_mention>` - Make character always reply on messages of a certain user (works per channel)
 - `unhunt <@user_mention>` - Stop hunting user
 - `hunt chance <@user_mention> <chance>` - Change the probability of replies to a hunted user `in %` (works per channel)
