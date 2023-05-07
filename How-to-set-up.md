@@ -1,3 +1,8 @@
+# Foreword
+Even though this guide is so clear-n-easy that even my grandma wound not have any problems with that, you still need to have at least some basic PC-user skills. I'm not gonna help you with creating the Discord Bot itself or solving the problems with your operating system, this is a Google's job.
+
+---
+
 #### 1. Go to the [Last Release](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/releases/latest) page and download the version for your OS.
   - ![image](https://user-images.githubusercontent.com/55811932/236683375-21c5def7-b1ee-45ec-82be-da8ba38a170d.png)
 
