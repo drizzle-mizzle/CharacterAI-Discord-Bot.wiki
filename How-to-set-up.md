@@ -1,5 +1,5 @@
 # Foreword
-Even though this guide is so clear-n-easy that even my grandma wound not have any problems with that, you still need to have at least some basic PC-user skills. I'm not gonna help you with creating the Discord Bot itself or solving the problems with your operating system, this is a Google's job.
+Even though this guide is so clear-n-easy that even my grandma wound not have any problems with that, you still need to have at least some basic PC-user skills. Don't expect me to help you with things like creating the Discord Bot itself or solving the problems with your operating system, this is a Google's job.
 
 ---
 
