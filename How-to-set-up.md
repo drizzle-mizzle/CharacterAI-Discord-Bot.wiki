@@ -24,12 +24,12 @@ Even though this guide is so clear-n-easy that even my grandma wound not have an
 
   - ![image](https://user-images.githubusercontent.com/55811932/212528975-9a162993-9c70-4e18-aab1-68a9df09f69e.png)
 
-##### 6. Reload the page (DevTools should remain open).
-##### 7. Now you should see a list of requests. Locate "auth0/" and open its `Response` / `Preview` page.
+#### 6. Reload the page (DevTools should remain open).
+#### 7. Now you should see a list of requests. Locate "auth0/" and open its `Response` / `Preview` page.
 
   - ![image](https://user-images.githubusercontent.com/55811932/208904061-f2628020-3e77-4f01-865b-809a8234c70b.png)
 
-##### 8. That's your accout auth token **(don't mix it up with the one in `Payload` page!)**
+#### 8. That's your accout auth token **(don't mix it up with the one in `Payload` page!)**
 
   - ![image](https://user-images.githubusercontent.com/55811932/208904455-8331a2d5-5160-448e-9464-77fb62d410b7.png)
 
