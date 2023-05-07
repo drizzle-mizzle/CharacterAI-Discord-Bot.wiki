@@ -8,4 +8,4 @@ Change `@bot help me` to `@bot  help me` or `@bot .help me`. (`help` is a comman
 
 ## [upd 14.04.2023] Memory consuming:
 - At least 500mb of storage is required, due to the need to use a Puppeteer now.<br> (Linux dependencies are not included)
-- RAM consuming is between 50-200mb (on Windows). May be bigger on linux.
+- RAM consuming is between **50-200mb** on Windows and **250-300mb** on Linux (WSL Ubuntu)
