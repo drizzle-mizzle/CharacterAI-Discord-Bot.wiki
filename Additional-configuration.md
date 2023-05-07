@@ -1,3 +1,5 @@
+# Config settings description
+
 - If you want to give other users ability to configure a bot, give them a role and place its name in `discord_bot_role`.
   - *(or simply re-invite bot to the server, if it has manage roles permission, it will create it by itself)*
 - Specify prefixes in `discord_bot_prefixes`.
