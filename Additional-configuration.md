@@ -1,7 +1,7 @@
 # Config settings description
 
 - #### If you want to give other users ability to configure a bot, give them a role and place its name in `discord_bot_role`.
-  - *(or simply re-invite bot to the server, if it has manage roles permission, it will create it by itself)*
+  - *(if bot has a Manage Roles permission, it can create this role by itself in the moment when he will join the server)*
 - #### Specify prefixes in `discord_bot_prefixes`.
 - #### Specify name for the category with private channels in `discord_private_category_name`.
   - see [`private` command](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#private---create-a-private-chat-with-a-character-every-time-the-user-without-a-bot-role-or-not-a-server-owner-creates-new-chat-his-previous-chat-becomes-inactive)
