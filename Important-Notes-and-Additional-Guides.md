@@ -1,11 +1,12 @@
-## ⚠ Failed to execute command:
+# ⚠ Failed to execute command:
 ![image](https://user-images.githubusercontent.com/55811932/230456530-c08aa6fc-6d25-4322-8911-1d521c782a79.png)<br>
 Due to the condition that the main functional part of this bot is the sending of a various text messages to a character, sometimes you may suddenly encounter the problem that your message starts with a word that is being reserved for a certain command.
 ###### [upd]: Commands will not be executed with replies now, only with direct calls like `@mention command` and `.prefix command`.
 #### Solution:
-Change `@bot help me` to `@bot  help me` or `@bot .help me`. (`help` is a command) so it wouldn't be recognized as a command.
+Change `@bot help me` to `@bot  help me` or `@bot .help me`. (`help` is a command) so it wouldn't be recognized as a command.<br>
+This inconvenience will be fixed later.
 
-## Restore the history from your browser:
+# Restore the history from your browser:
 In case you want to continue a *chat history* that you have started in your browser, or if you lost all your chats with the bot and want to restore some of these, you can use [`set history`](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#set-history-id---set-history-id-for-a-current-channel) command.<br>
 Steps:
   1. Open a chat with a needed character:<br>
