@@ -3,7 +3,7 @@
 
 - #### `help <page?>` - Commands
 - #### `link` - Get original character link
-- #### `find character <query>` - Find and set character by it's name
+- #### `find character <query>` - Find and set character by its name
   - Alias: `find`
 - #### `set character <id>` - Set character by id
   - Aliases: `set`, `sc`
@@ -19,10 +19,10 @@
 - #### `continue history <channel>` - Copy history id from another channel
   - Alias: `continue`, `ch`
   - Example: `continue #channel2` => `History_id for this channel was changed from channel1_history_id to channel2_history_id`
-- #### `private` - Create a private chat with a character *(every time the user without a bot role (or not a server owner) creates new chat, his previous chat becomes inactive)*
+- #### `private` - Create a private chat with a character *(every time the user without a bot role [or not a server owner] creates a new chat, his previous chat becomes inactive)*
   - Alias: `pc`
-- #### `add <channel_id> <user>` - Add user to your private chat
-- #### `kick <user>` - Kick user from your private chat *(use it **in** channel you want to kick user from)*
+- #### `add <channel_id> <user>` - Add the user to your private chat
+- #### `kick <user>` - Kick the user from your private chat *(use it **in** channel you want to kick user from)*
 - #### `clear` - Delete all inactive private channels
 - #### `audience mode <mode?>` - Enable/disable audience mode *(what is the audience mode - read below)*
   - Alias: `amode`
