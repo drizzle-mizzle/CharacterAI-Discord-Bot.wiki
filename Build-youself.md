@@ -6,7 +6,7 @@
     - If you use Linux or macOS, change `win-x64` to `linux-x64` or `osx-x64` accordingly
   ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/fc439b1b-0984-463f-b72b-f3b9b330ab01)<br>
 5. Go to the `CharacterAI-Discord-Bot\bin\Release\net7.0\[win|linux|osx]-x64`
-6. Your build application will lay **in the `publish` folder** ready to work.
+6. Your built application will lay **in the `publish` folder** ready to work.
 #
 
 - If you publish for the Windows, you may want to add `-p:PublishSingleFile=true` parameter to the publish command, so you could get a pretty little .exe file instead of the .dll mess:
