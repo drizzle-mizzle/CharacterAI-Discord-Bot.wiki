@@ -1,5 +1,5 @@
 1. Install [.NET 7.0 SDK](https://dotnet.microsoft.com/en-us/download)
-2. Download the source code
+2. Clone the repo
 3. Go to the project directory<br>
   ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/5f57cb57-2cb4-465c-9e14-dd7a157639f2)
 4. Execute `dotnet publish -c Release -r win-x64 --self-contained true`<br>
