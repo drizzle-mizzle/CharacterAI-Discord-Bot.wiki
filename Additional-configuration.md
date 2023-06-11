@@ -29,7 +29,7 @@
 - #### Specify `custom_chrome_executable_full_path` with a full path to predownloaded chrome/chromium executable file (it will overwrite `custom_chrome_directory` setting). Use it if you want bot to use one of your pre-installed browsers, or if you have issues with an embedded one. You can download it [here.](https://chromium.woolyss.com/download/)
   - ex. Linux: `"~/some_folder/chrome_browser_folder/chrome"`;
   - ex. Windows (double slash required): `"C:\\some_folder\\chrome_browser_folder\\chrome.exe"`.
-- #### `public_mode` and `hoster_discord_id` - see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode).
+- #### `public_mode` and `hoster_discord_id` - see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode-(experimental)).
 - #### Set `enable_translate_button` to `true` and specify `deepl_api_token` with your DeepL API token if you want to use embedded messages translator. 
   - To get a token, you will need to [create a DeepL account and subscribe on a (free or paid) DeepL API plan.](https://www.deepl.com/pro-api?cta=header-pro-api)
 - #### Specify `default_translate_language` with a language you want `translate button` to translate messages on by default.
