@@ -38,3 +38,4 @@
   - You can see all supported languages here: [DeepL API Docs](https://www.deepl.com/ru/docs-api/translate-text/translate-text/)
 - #### Specify `discord_error_log_channel_id` with ID of a channel you want bot to send error messages to.
   - (experimental, not all errors can be captured)
+- #### Set `enable_cai_plus_mode` to `true` if you want your bot to use **c.ai+** paid API
