@@ -17,7 +17,7 @@
 
 #
 
-- If you publish for the Windows, you may want to add `-p:PublishSingleFile=true` parameter to the publish command, so you could get a pretty little .exe file instead of the .dll mess:
+- You may want to add `-p:PublishSingleFile=true` parameter to the publish command, so you could get a pretty little binary file instead of the .dll mess:
 
 ```powershell
 dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
