@@ -59,7 +59,7 @@
 - #### #### `status <type>` - Change bot presence status
   - Type: `0` - Offline, `1` - Online, `2` - Idle, `3` - AFK, `4` - DND, `5` - Invisible *(idk if everything works)*
 - #### `ping` - check latency
-- #### `target language <language code>` - Change the target language for translate button. You can find all supported languages here: [DeepL API Docs](https://www.deepl.com/ru/docs-api/translate-text/translate-text/)
+- #### `target language <language code>` - Change the target language for translate button in current channel. You can find all supported languages here: [DeepL API Docs](https://www.deepl.com/ru/docs-api/translate-text/translate-text/). Set to `0` to disable translator.
   - Alias: `lang`
 - #### `reboot` - Relaunch browser. Use it if character begings to respond way too slow.
 - #### `servers-list` - Show joined servers *(can be executed only by hoster, see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode))*
