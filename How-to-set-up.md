@@ -7,9 +7,9 @@ Even though this guide is so clear-n-easy that even my grandma wound not have an
   - ![image](https://user-images.githubusercontent.com/55811932/236683375-21c5def7-b1ee-45ec-82be-da8ba38a170d.png)
 
 #### 2. Create a new Discord application (you can easily find the guides on the internet, so I won't focus on this part here).
-  - **All `Privileged Gateway Intents` are required:**
-
-    ![image](https://user-images.githubusercontent.com/55811932/236683665-1246a36b-a5b4-429c-9d2c-6710370ee673.png)
+  - **Enable required `Privileged Gateway Intents`:**
+    
+    ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/b055f210-4c33-4cb5-92db-8e6399458c45)
 
   - Required bot permissions:
     
@@ -54,7 +54,7 @@ Even though this guide is so clear-n-easy that even my grandma wound not have an
     - Run it with `./CharacterAI_Discord_Bot`
 #### 11. Set the character:
   - ##### **With an embedded search:**
-    - Run command `find <query>` and select a character
+    - Run command `#find <query>` and select a character
 
       ![image](https://user-images.githubusercontent.com/55811932/212528681-95b70fc8-9d42-4103-b5ba-444348595d42.png)
 
