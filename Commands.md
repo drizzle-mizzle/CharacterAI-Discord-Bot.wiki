@@ -1,6 +1,7 @@
 ###### ⚡ Some text arguments with multiple words may require to be quoted: `some_command "word1, word2"`
 ###### ⚡ In <argument?> - "?" stands for an optional argument.
 
+- #### `exit` - Shut bot down
 - #### `help <page?>` - Commands
 - #### `link` - Get original character link
 - #### `find character <query>` - Find and set character by its name
@@ -62,6 +63,7 @@
   - Alias: `lang`
 - #### `reboot` - Relaunch browser. Use it if character begings to respond way too slow.
 - #### `servers-list` - Show joined servers *(can be executed only by hoster, see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode))*
+  - Alias: `sl`
 - #### `all-alert <text>` - Send a broadcast message to all known channels.
 
 ## Audience mode (experimental)
