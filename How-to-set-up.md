@@ -7,7 +7,7 @@ Even though this guide is so clear-n-easy that even my grandma wound not have an
   - ![image](https://user-images.githubusercontent.com/55811932/236683375-21c5def7-b1ee-45ec-82be-da8ba38a170d.png)
 
 #### 2. Create a new Discord application (you can easily find the guides on the internet, so I won't focus on this part here).
-  - **Enable required `Privileged Gateway Intents`:**
+  - **Enable `SERVER MEMBERS INTENT` and `MESSAGE CONTENT INTENT`:**
     
     ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/b055f210-4c33-4cb5-92db-8e6399458c45)
 
