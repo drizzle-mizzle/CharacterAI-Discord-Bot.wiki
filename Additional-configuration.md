@@ -1,10 +1,11 @@
 # Config settings description
 
-- #### If you want to give other users ability to configure a bot, give them a role and place its name in `discord_bot_role`.
+- #### If you want to give other users ability to configure the bot, give them a role and place its name in `discord_bot_role`.
   - *(if bot has a Manage Roles permission, it can create this role by itself in the moment when it will join the server)*
 - #### Specify call prefixes in `discord_bot_call_prefixes`.
 - #### Specify command subprefix in `discord_bot_command_subprefix`.
   - e.g. `.ai #reset` where `.ai ` is a call prefix and `#` is command subprefix
+  - It's needed so you would not accidentally trigger the command when you talk with a character
 - #### Specify name for the category with private channels in `discord_private_category_name`.
   - see [`private` command](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#private---create-a-private-chat-with-a-character-every-time-the-user-without-a-bot-role-or-not-a-server-owner-creates-new-chat-his-previous-chat-becomes-inactive)
 - #### Specify `default_audience_mode` with `1`/`2`/`3` if you want it to be enabled by default on the bot launch.
