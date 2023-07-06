@@ -20,7 +20,7 @@
 - #### Set `allow_dm` to `false` if you want to prevent bot from replying on direct messages.
 - #### Specify `rate_limit` with an amount of maximum allowed messages per minute for each user.
 - #### Specify `default_replies_delay` with a time (in seconds) you want your characters to wait before responding. Useful for channels where you have two characters talk to each other.
-  - see (`delay` command)[https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#delay-time-in-seconds---add-delay-to-character-responeses-may-be-useful-if-you-dont-want-two-bots-to-reply-to-each-other-too-fast]
+  - see [`delay` command](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#delay-time-in-seconds---add-delay-to-character-responeses-may-be-useful-if-you-dont-want-two-bots-to-reply-to-each-other-too-fast)
 - #### Set `enable_swipe_buttons` to `false` if you want to disable answers swiping.
 - #### Set `enable_stop_button` to `false` if you want to disable stop buttons. These are needed so bot would ignore the next message from another bot, when one pressed, which will interrupt their conversation.
 - #### Specify `buttons_remove_delay` with a time (in seconds) when swipe buttons should be automatically removed *(you can set it to 0 to disable it completely, but it can cause a problem when buttons on some old messages (which can't be swiped anymore) do not disappear at all)*.
