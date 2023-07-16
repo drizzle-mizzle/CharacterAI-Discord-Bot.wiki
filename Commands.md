@@ -13,14 +13,14 @@
   - Alias: `reset`
   - Use `reset -all` to drop a history in all channels **on the server**
 - #### `get history` - Get history id for a current channel
-  - Example: `#gh` => `Current history_id: 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g`
+  - Example: `gh` => `Current history_id: 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g`
   - Alias: `gh`
 - #### `set history <id>` - Set history id for a current channel
   - Alias: `sh`
-  - Example: `#sh new_id` => `History_id for this channel was changed from 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g to new_id`
+  - Example: `sh new_id` => `History_id for this channel was changed from 8iivXQTlYLWTdZLrpwwIilFP6sG75epIr88NK9yGh8g to new_id`
 - #### `continue history <channel>` - Copy history id from another channel
   - Alias: `continue`, `ch`
-  - Example: `#continue #channel2` => `History_id for this channel was changed from channel1_history_id to channel2_history_id`
+  - Example: `continue #channel2` => `History_id for this channel was changed from channel1_history_id to channel2_history_id`
 - #### `private` - Create a private chat with a character *(every time the user without a bot role [or not a server owner] creates a new chat, his previous chat becomes inactive)*
   - Alias: `pc`
 - #### `add <channel_id> <user>` - Add the user to your private chat
@@ -29,8 +29,8 @@
 - #### `audience mode <mode?>` - Enable/disable audience mode *(what is the audience mode - read below)*
   - Alias: `amode`
   - Mode: `0` - disabled, `1` - username only, `2` - quote only, `3` - quote and username
-  - Example: `#amode 3` => `Audience mode: quote and username!`
-  - Example: `#amode` => `Current mode: 0 - disabled`
+  - Example: `amode 3` => `Audience mode: quote and username!`
+  - Example: `amode` => `Current mode: 0 - disabled`
 - #### `call user <user> <any text?>` - Make character call other user *(you can use it to make two bots talk to each other)*
   - Aliases: `call`, `cu`
   - Example: `@some_character #call @another_character Do you love donuts?`
@@ -39,16 +39,16 @@
   - *(if no amount argument provided, default `1` will be used)*
   - *(commands will not be ignored, amount can be reduced with another call)*
 - #### `delay <time in seconds>` - Add delay to character responeses (may be useful if you don't want two bots to reply to each other too fast)
-  - Example: `#delay 5` => `Replies delay for current channel was changed from 0s to 5s`
+  - Example: `delay 5` => `Replies delay for current channel was changed from 0s to 5s`
 - #### `reply chance <chance>` - Change the probability of random replies on new users' messages `in %`(works per channel). It's better to use it with the `audience mode` enabled. If you use it on a big server with a fast chat speed, consider using the fractional values, like `0.2` (0.2/100 = 1 message out of 500).
   - Alias: `rc`
-  - Example: `#rc 50` => `Probability of random replies in current channel was changed from 0% to 50%`
+  - Example: `rc 50` => `Probability of random replies in current channel was changed from 0% to 50%`
   - *(default value = 0%)*
 - #### `hunt <@user_mention>` - Make character always reply on messages of a certain user (works per channel)
 - #### `unhunt <@user_mention>` - Stop hunting user
 - #### `hunt chance <@user_mention> <chance>` - Change the probability of replies to a hunted user `in %` (works per channel)
   - Alias: `hc`
-  - Example: `#hc @user 50` => `Probability of replies for @user was changed from 100% to 50%`
+  - Example: `hc @user 50` => `Probability of replies for @user was changed from 100% to 50%`
   - *(default value = 100%)*
 - #### `ignore <@user_mention>` - Prevent user from calling the bot
   - Alias: `ban`
