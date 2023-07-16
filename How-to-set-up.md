@@ -55,16 +55,14 @@ Even though this guide is so clear-n-easy that even my grandma wound not have an
 #### 11. Set the character:
   - ##### **With an embedded search:**
     - Run command `#find <query>` and select a character
-
-      ![image](https://user-images.githubusercontent.com/55811932/212528681-95b70fc8-9d42-4103-b5ba-444348595d42.png)
+      
+      ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/bc8f875f-c453-430e-836a-4931a911cf1b)
 
   - ##### **With a browser:**
     - Open a chat with a character you want to add on your server;
     - In adress bar locate and copy character's id (it's right after '/chat?char=...');
     - ![image](https://user-images.githubusercontent.com/55811932/208032897-71a459f4-4db3-47b0-a042-d772a3f0c01b.png)
-    - Run the bot command `set <id>`
-
-      ![chrome_2fdXOMDEcS](https://user-images.githubusercontent.com/55811932/211129208-8cb7cc80-d1cd-4c04-a0f1-e146345972cc.gif)
+    - Run the bot command `#set <id>`
 
 #### 12. **Enjoy converstaion!**<br>
 - **And please, read the [Important-Notes-and-Additional-Guides](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Important-Notes-and-Additional-Guides) and [Additional-configuration](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Additional-configuration) pages to avoid silly questions.**
