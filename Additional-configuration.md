@@ -3,12 +3,12 @@
 - #### If you want to give other users ability to configure the bot, give them a role and place its name in `discord_bot_role`.
   - *(if bot has a Manage Roles permission, it can create this role by itself in the moment when it will join the server)*
 - #### Specify call prefixes in `discord_bot_call_prefixes`.
-- #### Specify command subprefix in `discord_bot_command_subprefix`.
+- #### ⚡Specify command subprefix in `discord_bot_command_subprefix`.
   - e.g. `.ai #reset` where `.ai ` is a call prefix and `#` is command subprefix
   - It's needed so you would not accidentally trigger the command when you talk with a character
 - #### Specify name for the category with private channels in `discord_private_category_name`.
   - see [`private` command](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#private---create-a-private-chat-with-a-character-every-time-the-user-without-a-bot-role-or-not-a-server-owner-creates-new-chat-his-previous-chat-becomes-inactive)
-- #### Specify `default_audience_mode` with `1`/`2`/`3` if you want it to be enabled by default on the bot launch.
+- #### ⚡Specify `default_audience_mode` with `1`/`2`/`3` if you want it to be enabled by default on the bot launch.
   - see [`audience mode` command](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#audience-mode-mode---enabledisable-audience-mode-what-is-the-audience-mode---read-below)
 - #### `audience_mode_quote_format` - Custom quote format for the audience mode. Change it if you talk with your characters on the language that is different from English, or if you need some specific format for RP.
   - see [example](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#audience-mode-experimental)
@@ -32,7 +32,7 @@
 - #### Specify `custom_chrome_executable_full_path` with a full path to predownloaded chrome/chromium executable file (it will overwrite `custom_chrome_directory` setting). Use it if you want bot to use one of your pre-installed browsers, or if you have issues with an embedded one. You can download it [here.](https://chromium.woolyss.com/download/)
   - ex. Linux: `"~/some_folder/chrome_browser_folder/chrome"`;
   - ex. Windows (double slash required): `"C:\\some_folder\\chrome_browser_folder\\chrome.exe"`.
-- #### `public_mode` and `hoster_discord_id` - see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode-(experimental)).
+- #### ⚡`public_mode` and `hoster_discord_id` - see [Public mode](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Public-mode-(experimental)).
 - #### Set `enable_translate_button` to `true` and specify `deepl_api_token` with your DeepL API token if you want to use embedded messages translator. 
   - To get a token, you will need to [create a DeepL account and subscribe on a (free or paid) DeepL API plan.](https://www.deepl.com/pro-api?cta=header-pro-api)
 - #### Specify `default_translate_language` with a language you want `translate button` to translate messages on by default.
