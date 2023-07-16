@@ -57,7 +57,7 @@
 - #### `activity <type> <text>` - Change bot activity status
   - Types: `0` - Playing, `1` - Streaming, `2` - Listening, `3` - Watching, `4` - Custom, `5` - Competing *(idk if everything works)*
   - *(provide `0` for `text` to clear activity)*
-- #### #### `status <type>` - Change bot presence status
+- #### `status <type>` - Change bot presence status
   - Type: `0` - Offline, `1` - Online, `2` - Idle, `3` - AFK, `4` - DND, `5` - Invisible *(idk if everything works)*
 - #### `ping` - check latency
 - #### `target language <language code>` - Change the target language for translate button in current channel. You can find all supported languages here: [DeepL API Docs](https://www.deepl.com/ru/docs-api/translate-text/translate-text/). Set to `0` to disable translator.
