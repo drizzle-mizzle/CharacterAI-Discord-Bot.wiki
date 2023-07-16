@@ -1,7 +1,8 @@
-###### ⚡ Some text arguments with multiple words may require to be quoted: `some_command "word1, word2"`
+###### ⚡ Some text arguments with multiple words may require to be quoted: `some_command "word1, word2"`.
 ###### ⚡ In <argument?> - "?" stands for an optional argument.
+###### ⚡ It's required to use [**subrefix**](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Additional-configuration#specify-command-subprefix-in-discord_bot_command_subprefix) to execute the commands. Why, read [here](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/issues/95).
 
-- #### `exit` - Shut bot down
+- #### `exit` - Shut the bot down. ⚡**Use it instead of regular application closing to make sure that bot won't leave some processes working in background.**
 - #### `help <page?>` - Commands
 - #### `link` - Get original character link
 - #### `find character <query>` - Find and set character by its name
