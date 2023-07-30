@@ -4,12 +4,13 @@ Steps:
   1. Open a chat with a needed character:<br>
     ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/e17955ab-d000-409d-bd28-34f7e1cb223d)
   2. Go to the Saved Chats page and choose some chat:<br>
-    ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/8427f1ac-23fe-4515-9844-98987dbef068)
-    ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/b35df221-d869-431e-a652-cf0b9785a71a)
+    <img width="300" src="https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/8427f1ac-23fe-4515-9844-98987dbef068"/>
+    <img width="300" src="https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/b35df221-d869-431e-a652-cf0b9785a71a"/>
+
   4. Open it and look at the adress bar of your browser. You will see a link to the chat with a character and id of the *current history*, it will be right after `hist=...` part:<br>
     ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/822e1152-f502-4fe9-a5b3-68a4088200f1)
   5. Copy its value (after `=`) and open Discord.
-  6. Call [`set history command`](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#set-history-id---set-history-id-for-a-current-channel) and specify the value as an argument:
+  6. Call [`set history command`](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/wiki/Commands#set-history-id---set-history-id-for-a-current-channel) and specify the value as argument:
     ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/7c978c07-7445-4b82-ad88-ee19513bedf7)
   7. That's it. Now all your subsequent messages will be sent to this chat.
 
