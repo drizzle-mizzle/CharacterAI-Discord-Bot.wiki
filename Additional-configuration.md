@@ -1,5 +1,7 @@
 # Config settings description
 
+# OBSOLETE! Will be updated later
+
 - #### If you want to give other users ability to configure the bot, give them a role and place its name in `discord_bot_role`.
   - *(if bot has a Manage Roles permission, it can create this role by itself in the moment when it will join the server)*
 - #### Specify call prefixes in `discord_bot_call_prefixes`.
